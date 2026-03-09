@@ -1,0 +1,8 @@
+node_modules
+.env
+dist
+.medusa
+.medusa/server
+.DS_Store
+coverage
+*.log

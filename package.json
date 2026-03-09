@@ -1,0 +1,43 @@
+{
+  "name": "props-menu-backend",
+  "version": "0.0.1",
+  "description": "Props Menu Medusa v2 backend",
+  "author": "Props Menu",
+  "license": "MIT",
+  "keywords": [
+    "sqlite",
+    "postgres",
+    "typescript",
+    "ecommerce",
+    "headless",
+    "medusa"
+  ],
+  "scripts": {
+    "build": "node ./node_modules/@medusajs/cli/cli.js build",
+    "start": "node ./node_modules/@medusajs/cli/cli.js start",
+    "dev": "node ./node_modules/@medusajs/cli/cli.js develop",
+    "seed": "node ./node_modules/@medusajs/cli/cli.js exec ./src/scripts/seed.ts"
+  },
+  "dependencies": {
+    "@medusajs/admin-sdk": "2.13.1",
+    "@medusajs/cli": "2.13.1",
+    "@medusajs/framework": "2.13.1",
+    "@medusajs/medusa": "2.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.11",
+    "@types/react": "^18.3.2",
+    "@types/react-dom": "^18.2.25",
+    "prop-types": "^15.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.14",
+    "yalc": "^1.0.0-pre.53"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "npm@11.7.0"
+}
